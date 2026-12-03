@@ -2871,5 +2871,121 @@
    "valores": null,
    "var_pct": 0.743
   }
+ },
+ "2026-12-03": {
+  "ibex": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del IBEX 35."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-02",
+   "frase": null,
+   "nivel": 19647.1,
+   "suben": [],
+   "valores": null,
+   "var_pct": 0.913
+  },
+  "msci": {
+   "al_alza": null,
+   "avisos": [
+    "MSCI World: había un dato intradía de hoy; se ha descartado y se muestra el último cierre.",
+    "MSCI no publica gratis la composición diaria de sus más de 1.300 valores, así que este bloque no incluye los que más suben y más bajan."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-02",
+   "frase": "Sesión de ligeras subidas para la bolsa mundial en su conjunto.",
+   "nivel": 4749.3,
+   "suben": [],
+   "valores": null,
+   "var_pct": 0.175
+  },
+  "ndx": {
+   "al_alza": 48,
+   "avisos": [],
+   "bajan": [
+    [
+     "Astera Labs, Inc.",
+     -8.3
+    ],
+    [
+     "Analog Devices",
+     -4.72
+    ],
+    [
+     "Western Digital",
+     -4.16
+    ]
+   ],
+   "fecha_cierre": "2026-12-02",
+   "frase": "Sesión negativa: 48 de 101 valores cerraron al alza y Astera Labs, Inc. (-8,30%) fue el más castigado.",
+   "nivel": 27367.56,
+   "suben": [
+    [
+     "Moderna",
+     5.93
+    ],
+    [
+     "Thomson Reuters Corporation",
+     4.04
+    ],
+    [
+     "Vertex Pharmaceuticals",
+     3.88
+    ]
+   ],
+   "valores": 101,
+   "var_pct": -0.568
+  },
+  "spx": {
+   "al_alza": 323,
+   "avisos": [],
+   "bajan": [
+    [
+     "Alexandria Real Estate Equities",
+     -8.65
+    ],
+    [
+     "Skyworks Solutions",
+     -8.36
+    ],
+    [
+     "Ford Motor Company",
+     -6.9
+    ]
+   ],
+   "fecha_cierre": "2026-12-02",
+   "frase": "Sesión sin grandes cambios: 323 de 502 valores cerraron al alza y Alexandria Real Estate Equities (-8,65%) fue el más castigado.",
+   "nivel": 7401.26,
+   "suben": [
+    [
+     "Moderna",
+     5.93
+    ],
+    [
+     "Humana",
+     5.25
+    ],
+    [
+     "Charles River Laboratories",
+     5.15
+    ]
+   ],
+   "valores": 502,
+   "var_pct": -0.04
+  },
+  "sx5e": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del Euro Stoxx 50."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-02",
+   "frase": null,
+   "nivel": 6210.59,
+   "suben": [],
+   "valores": null,
+   "var_pct": 1.193
+  }
  }
 }
