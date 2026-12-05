@@ -3103,5 +3103,120 @@
    "valores": null,
    "var_pct": 0.168
   }
+ },
+ "2026-12-05": {
+  "ibex": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del IBEX 35."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-04",
+   "frase": null,
+   "nivel": 19466.3,
+   "suben": [],
+   "valores": null,
+   "var_pct": -0.631
+  },
+  "msci": {
+   "al_alza": null,
+   "avisos": [
+    "MSCI no publica gratis la composición diaria de sus más de 1.300 valores, así que este bloque no incluye los que más suben y más bajan."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-04",
+   "frase": "Sesión negativa para la bolsa mundial en su conjunto.",
+   "nivel": 4704.1,
+   "suben": [],
+   "valores": null,
+   "var_pct": -1.131
+  },
+  "ndx": {
+   "al_alza": 39,
+   "avisos": [],
+   "bajan": [
+    [
+     "CoreWeave, Inc.",
+     -12.3
+    ],
+    [
+     "Nebius Group N.V.",
+     -11.43
+    ],
+    [
+     "Arm Holdings plc",
+     -10.21
+    ]
+   ],
+   "fecha_cierre": "2026-12-04",
+   "frase": "Jornada de fuertes caídas: 39 de 101 valores cerraron al alza y CoreWeave, Inc. (-12,30%) fue el más castigado.",
+   "nivel": 26895.39,
+   "suben": [
+    [
+     "Fortinet",
+     8.32
+    ],
+    [
+     "Monster Beverage",
+     3.2
+    ],
+    [
+     "Moderna",
+     2.98
+    ]
+   ],
+   "valores": 101,
+   "var_pct": -2.592
+  },
+  "spx": {
+   "al_alza": 277,
+   "avisos": [],
+   "bajan": [
+    [
+     "Coherent Corp.",
+     -9.53
+    ],
+    [
+     "Oracle Corporation",
+     -9.44
+    ],
+    [
+     "Monolithic Power Systems",
+     -8.12
+    ]
+   ],
+   "fecha_cierre": "2026-12-04",
+   "frase": "Sesión negativa: 277 de 501 valores cerraron al alza y Coherent Corp. (-9,53%) fue el más castigado.",
+   "nivel": 7297.07,
+   "suben": [
+    [
+     "Fortinet",
+     8.31
+    ],
+    [
+     "Akamai Technologies",
+     7.28
+    ],
+    [
+     "Ulta Beauty",
+     5.88
+    ]
+   ],
+   "valores": 501,
+   "var_pct": -1.471
+  },
+  "sx5e": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del Euro Stoxx 50."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-04",
+   "frase": null,
+   "nivel": 6201.54,
+   "suben": [],
+   "valores": null,
+   "var_pct": -0.313
+  }
  }
 }
