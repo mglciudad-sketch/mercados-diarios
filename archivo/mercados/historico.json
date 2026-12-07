@@ -3218,5 +3218,169 @@
    "valores": null,
    "var_pct": -0.313
   }
+ },
+ "2026-12-07": {
+  "ibex": {
+   "al_alza": 15,
+   "avisos": [],
+   "bajan": [
+    [
+     "ACS",
+     -2.96
+    ],
+    [
+     "Ferrovial",
+     -1.97
+    ],
+    [
+     "Santander",
+     -1.86
+    ]
+   ],
+   "fecha_cierre": "2026-12-04",
+   "frase": "Sesión negativa: 15 de 35 valores cerraron al alza y ACS (-2,96%) fue el más castigado.",
+   "nivel": 19466.3,
+   "suben": [
+    [
+     "Indra",
+     2.45
+    ],
+    [
+     "Laboratorios Rovi [es]",
+     2.35
+    ],
+    [
+     "Fluidra",
+     1.57
+    ]
+   ],
+   "valores": 35,
+   "var_pct": -0.631
+  },
+  "msci": {
+   "al_alza": null,
+   "avisos": [
+    "MSCI World: había un dato intradía de hoy; se ha descartado y se muestra el último cierre.",
+    "MSCI no publica gratis la composición diaria de sus más de 1.300 valores, así que este bloque no incluye los que más suben y más bajan."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-04",
+   "frase": "Sesión negativa para la bolsa mundial en su conjunto.",
+   "nivel": 4704.1,
+   "suben": [],
+   "valores": null,
+   "var_pct": -1.131
+  },
+  "ndx": {
+   "al_alza": 27,
+   "avisos": [],
+   "bajan": [
+    [
+     "Marvell Technology",
+     -4.65
+    ],
+    [
+     "Datadog",
+     -4.49
+    ],
+    [
+     "Axon Enterprise",
+     -3.68
+    ]
+   ],
+   "fecha_cierre": "2026-12-04",
+   "frase": "Jornada de fuertes caídas: 27 de 101 valores cerraron al alza y Marvell Technology (-4,65%) fue el más castigado.",
+   "nivel": 26895.39,
+   "suben": [
+    [
+     "Palo Alto Networks",
+     5.03
+    ],
+    [
+     "O'Reilly Automotive",
+     4.29
+    ],
+    [
+     "Cadence Design Systems",
+     4.05
+    ]
+   ],
+   "valores": 101,
+   "var_pct": -2.592
+  },
+  "spx": {
+   "al_alza": 279,
+   "avisos": [],
+   "bajan": [
+    [
+     "Coherent Corp.",
+     -9.53
+    ],
+    [
+     "Oracle Corporation",
+     -9.44
+    ],
+    [
+     "Monolithic Power Systems",
+     -8.12
+    ]
+   ],
+   "fecha_cierre": "2026-12-04",
+   "frase": "Sesión negativa: 279 de 503 valores cerraron al alza y Coherent Corp. (-9,53%) fue el más castigado.",
+   "nivel": 7297.07,
+   "suben": [
+    [
+     "Fortinet",
+     8.31
+    ],
+    [
+     "Akamai Technologies",
+     7.28
+    ],
+    [
+     "Ulta Beauty",
+     5.88
+    ]
+   ],
+   "valores": 503,
+   "var_pct": -1.471
+  },
+  "sx5e": {
+   "al_alza": 27,
+   "avisos": [],
+   "bajan": [
+    [
+     "Nokia",
+     -4.69
+    ],
+    [
+     "Schneider Electric",
+     -2.77
+    ],
+    [
+     "Siemens Energy",
+     -2.5
+    ]
+   ],
+   "fecha_cierre": "2026-12-04",
+   "frase": "Sesión de ligeras caídas: 27 de 50 valores cerraron al alza y Nokia (-4,69%) fue el más castigado.",
+   "nivel": 6201.54,
+   "suben": [
+    [
+     "Rheinmetall",
+     4.55
+    ],
+    [
+     "SAP",
+     2.71
+    ],
+    [
+     "Deutsche Börse",
+     2.55
+    ]
+   ],
+   "valores": 50,
+   "var_pct": -0.313
+  }
  }
 }
