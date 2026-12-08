@@ -3382,5 +3382,121 @@
    "valores": 50,
    "var_pct": -0.313
   }
+ },
+ "2026-12-08": {
+  "ibex": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del IBEX 35."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-07",
+   "frase": null,
+   "nivel": 19498.4,
+   "suben": [],
+   "valores": null,
+   "var_pct": 0.165
+  },
+  "msci": {
+   "al_alza": null,
+   "avisos": [
+    "MSCI World: había un dato intradía de hoy; se ha descartado y se muestra el último cierre.",
+    "MSCI no publica gratis la composición diaria de sus más de 1.300 valores, así que este bloque no incluye los que más suben y más bajan."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-07",
+   "frase": "Sesión negativa para la bolsa mundial en su conjunto.",
+   "nivel": 4663.9,
+   "suben": [],
+   "valores": null,
+   "var_pct": -0.855
+  },
+  "ndx": {
+   "al_alza": 56,
+   "avisos": [],
+   "bajan": [
+    [
+     "Copart",
+     -2.1
+    ],
+    [
+     "American Electric Power",
+     -1.05
+    ],
+    [
+     "CSX Corporation",
+     -0.99
+    ]
+   ],
+   "fecha_cierre": "2026-12-07",
+   "frase": "Jornada de fuertes caídas: 56 de 101 valores cerraron al alza y Copart (-2,10%) fue el más castigado.",
+   "nivel": 26454.18,
+   "suben": [
+    [
+     "CoreWeave, Inc.",
+     5.53
+    ],
+    [
+     "Nebius Group N.V.",
+     4.79
+    ],
+    [
+     "Lumentum",
+     3.72
+    ]
+   ],
+   "valores": 101,
+   "var_pct": -1.64
+  },
+  "spx": {
+   "al_alza": 134,
+   "avisos": [],
+   "bajan": [
+    [
+     "Sandisk",
+     -11.35
+    ],
+    [
+     "Tesla, Inc.",
+     -10.36
+    ],
+    [
+     "Bloom Energy",
+     -9.39
+    ]
+   ],
+   "fecha_cierre": "2026-12-07",
+   "frase": "Sesión negativa: 134 de 503 valores cerraron al alza y Sandisk (-11,35%) fue el más castigado.",
+   "nivel": 7222.54,
+   "suben": [
+    [
+     "Coinbase",
+     7.92
+    ],
+    [
+     "Charter Communications",
+     6.47
+    ],
+    [
+     "DoorDash",
+     5.37
+    ]
+   ],
+   "valores": 503,
+   "var_pct": -1.021
+  },
+  "sx5e": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del Euro Stoxx 50."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-07",
+   "frase": null,
+   "nivel": 6188.39,
+   "suben": [],
+   "valores": null,
+   "var_pct": -0.212
+  }
  }
 }
