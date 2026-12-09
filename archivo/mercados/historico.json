@@ -3498,5 +3498,120 @@
    "valores": null,
    "var_pct": -0.212
   }
+ },
+ "2026-12-09": {
+  "ibex": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del IBEX 35."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-08",
+   "frase": null,
+   "nivel": 19399.8,
+   "suben": [],
+   "valores": null,
+   "var_pct": -0.506
+  },
+  "msci": {
+   "al_alza": null,
+   "avisos": [
+    "MSCI no publica gratis la composición diaria de sus más de 1.300 valores, así que este bloque no incluye los que más suben y más bajan."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-08",
+   "frase": "Sesión de ligeras subidas para la bolsa mundial en su conjunto.",
+   "nivel": 4680.4,
+   "suben": [],
+   "valores": null,
+   "var_pct": 0.354
+  },
+  "ndx": {
+   "al_alza": 13,
+   "avisos": [],
+   "bajan": [
+    [
+     "ASML Holding N.V. New York Registry Shares",
+     -3.29
+    ],
+    [
+     "Sandisk",
+     -3.29
+    ],
+    [
+     "O'Reilly Automotive",
+     -3.18
+    ]
+   ],
+   "fecha_cierre": "2026-12-08",
+   "frase": "Sesión positiva: 13 de 101 valores cerraron al alza y Synopsys (+6,00%) fue el que más subió.",
+   "nivel": 26691.38,
+   "suben": [
+    [
+     "Synopsys",
+     6.0
+    ],
+    [
+     "Automatic Data Processing",
+     1.58
+    ],
+    [
+     "Idexx Laboratories",
+     0.96
+    ]
+   ],
+   "valores": 101,
+   "var_pct": 0.897
+  },
+  "spx": {
+   "al_alza": 223,
+   "avisos": [],
+   "bajan": [
+    [
+     "AutoZone",
+     -6.74
+    ],
+    [
+     "Jack Henry & Associates",
+     -6.47
+    ],
+    [
+     "Albemarle Corporation",
+     -5.58
+    ]
+   ],
+   "fecha_cierre": "2026-12-08",
+   "frase": "Sesión de ligeras subidas: 223 de 503 valores cerraron al alza y Charter Communications (+11,48%) fue el que más subió.",
+   "nivel": 7257.08,
+   "suben": [
+    [
+     "Charter Communications",
+     11.48
+    ],
+    [
+     "AppLovin",
+     11.4
+    ],
+    [
+     "Fortinet",
+     9.6
+    ]
+   ],
+   "valores": 503,
+   "var_pct": 0.478
+  },
+  "sx5e": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del Euro Stoxx 50."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-08",
+   "frase": null,
+   "nivel": 6173.87,
+   "suben": [],
+   "valores": null,
+   "var_pct": -0.235
+  }
  }
 }
