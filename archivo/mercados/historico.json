@@ -3729,5 +3729,121 @@
    "valores": null,
    "var_pct": 0.59
   }
+ },
+ "2026-12-11": {
+  "ibex": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del IBEX 35."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-10",
+   "frase": null,
+   "nivel": 19242.7,
+   "suben": [],
+   "valores": null,
+   "var_pct": -1.153
+  },
+  "msci": {
+   "al_alza": null,
+   "avisos": [
+    "MSCI World: había un dato intradía de hoy; se ha descartado y se muestra el último cierre.",
+    "MSCI no publica gratis la composición diaria de sus más de 1.300 valores, así que este bloque no incluye los que más suben y más bajan."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-10",
+   "frase": "Jornada de fuertes caídas para la bolsa mundial en su conjunto.",
+   "nivel": 4560.7,
+   "suben": [],
+   "valores": null,
+   "var_pct": -2.587
+  },
+  "ndx": {
+   "al_alza": 25,
+   "avisos": [],
+   "bajan": [
+    [
+     "Thomson Reuters Corporation",
+     -4.69
+    ],
+    [
+     "Nebius Group N.V.",
+     -2.75
+    ],
+    [
+     "CoreWeave, Inc.",
+     -2.71
+    ]
+   ],
+   "fecha_cierre": "2026-12-10",
+   "frase": "Jornada de fuertes caídas: 25 de 101 valores cerraron al alza y Thomson Reuters Corporation (-4,69%) fue el más castigado.",
+   "nivel": 25980.12,
+   "suben": [
+    [
+     "CSX Corporation",
+     2.03
+    ],
+    [
+     "Booking Holdings",
+     1.04
+    ],
+    [
+     "PDD Holdings Inc.",
+     1.04
+    ]
+   ],
+   "valores": 101,
+   "var_pct": -3.249
+  },
+  "spx": {
+   "al_alza": 29,
+   "avisos": [],
+   "bajan": [
+    [
+     "Ciena",
+     -11.61
+    ],
+    [
+     "United Rentals",
+     -10.24
+    ],
+    [
+     "Applied Materials",
+     -8.92
+    ]
+   ],
+   "fecha_cierre": "2026-12-10",
+   "frase": "Jornada de fuertes caídas: 29 de 503 valores cerraron al alza y Ciena (-11,61%) fue el más castigado.",
+   "nivel": 7046.57,
+   "suben": [
+    [
+     "Skydance",
+     7.44
+    ],
+    [
+     "Copart",
+     4.48
+    ],
+    [
+     "AutoZone",
+     2.65
+    ]
+   ],
+   "valores": 503,
+   "var_pct": -2.914
+  },
+  "sx5e": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del Euro Stoxx 50."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-10",
+   "frase": null,
+   "nivel": 6120.96,
+   "suben": [],
+   "valores": null,
+   "var_pct": -1.439
+  }
  }
 }
