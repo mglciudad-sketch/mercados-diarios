@@ -3845,5 +3845,138 @@
    "valores": null,
    "var_pct": -1.439
   }
+ },
+ "2026-12-12": {
+  "ibex": {
+   "al_alza": 1,
+   "avisos": [
+    "IBEX 35: ranking calculado con 8 de 35 valores (faltan datos de algunos)."
+   ],
+   "bajan": [
+    [
+     "Repsol",
+     -4.21
+    ],
+    [
+     "Mapfre",
+     -3.19
+    ],
+    [
+     "BBVA",
+     -2.39
+    ]
+   ],
+   "fecha_cierre": "2026-12-11",
+   "frase": "Sesión negativa: 1 de 8 valores cerraron al alza y Repsol (-4,21%) fue el más castigado.",
+   "nivel": 19042.4,
+   "suben": [
+    [
+     "Telefónica",
+     1.58
+    ]
+   ],
+   "valores": 8,
+   "var_pct": -1.041
+  },
+  "msci": {
+   "al_alza": null,
+   "avisos": [
+    "MSCI no publica gratis la composición diaria de sus más de 1.300 valores, así que este bloque no incluye los que más suben y más bajan."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-11",
+   "frase": "Sesión sin grandes cambios para la bolsa mundial en su conjunto.",
+   "nivel": 4554.2,
+   "suben": [],
+   "valores": null,
+   "var_pct": -0.143
+  },
+  "ndx": {
+   "al_alza": 59,
+   "avisos": [],
+   "bajan": [
+    [
+     "CoreWeave, Inc.",
+     -7.26
+    ],
+    [
+     "Nebius Group N.V.",
+     -6.59
+    ],
+    [
+     "Strategy Inc",
+     -6.47
+    ]
+   ],
+   "fecha_cierre": "2026-12-11",
+   "frase": "Sesión positiva: 59 de 101 valores cerraron al alza y Shopify Inc. Class A Subordinate Voting Shares (+10,43%) fue el que más subió.",
+   "nivel": 26312.85,
+   "suben": [
+    [
+     "Shopify Inc. Class A Subordinate Voting Shares",
+     10.43
+    ],
+    [
+     "Broadcom",
+     8.69
+    ],
+    [
+     "Teradyne",
+     6.85
+    ]
+   ],
+   "valores": 101,
+   "var_pct": 1.281
+  },
+  "spx": {
+   "al_alza": 242,
+   "avisos": [],
+   "bajan": [
+    [
+     "Dell Technologies",
+     -8.85
+    ],
+    [
+     "Principal Financial Group",
+     -8.63
+    ],
+    [
+     "APA Corporation",
+     -8.26
+    ]
+   ],
+   "fecha_cierre": "2026-12-11",
+   "frase": "Sesión de ligeras subidas: 242 de 503 valores cerraron al alza y United Airlines Holdings (+10,81%) fue el que más subió.",
+   "nivel": 7066.17,
+   "suben": [
+    [
+     "United Airlines Holdings",
+     10.81
+    ],
+    [
+     "Broadcom",
+     8.72
+    ],
+    [
+     "Coherent Corp.",
+     6.96
+    ]
+   ],
+   "valores": 503,
+   "var_pct": 0.278
+  },
+  "sx5e": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del Euro Stoxx 50."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-11",
+   "frase": null,
+   "nivel": 6075.43,
+   "suben": [],
+   "valores": null,
+   "var_pct": -0.744
+  }
  }
 }
