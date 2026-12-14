@@ -3978,5 +3978,169 @@
    "valores": null,
    "var_pct": -0.744
   }
+ },
+ "2026-12-14": {
+  "ibex": {
+   "al_alza": 8,
+   "avisos": [],
+   "bajan": [
+    [
+     "Repsol",
+     -4.21
+    ],
+    [
+     "Solaria",
+     -4.16
+    ],
+    [
+     "Mapfre",
+     -3.19
+    ]
+   ],
+   "fecha_cierre": "2026-12-11",
+   "frase": "Sesión negativa: 8 de 35 valores cerraron al alza y Repsol (-4,21%) fue el más castigado.",
+   "nivel": 19042.4,
+   "suben": [
+    [
+     "International Airlines Group",
+     3.04
+    ],
+    [
+     "Cellnex Telecom",
+     2.76
+    ],
+    [
+     "Fluidra",
+     1.93
+    ]
+   ],
+   "valores": 35,
+   "var_pct": -1.041
+  },
+  "msci": {
+   "al_alza": null,
+   "avisos": [
+    "MSCI World: había un dato intradía de hoy; se ha descartado y se muestra el último cierre.",
+    "MSCI no publica gratis la composición diaria de sus más de 1.300 valores, así que este bloque no incluye los que más suben y más bajan."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-11",
+   "frase": "Sesión sin grandes cambios para la bolsa mundial en su conjunto.",
+   "nivel": 4554.2,
+   "suben": [],
+   "valores": null,
+   "var_pct": -0.143
+  },
+  "ndx": {
+   "al_alza": 64,
+   "avisos": [],
+   "bajan": [
+    [
+     "Cadence Design Systems",
+     -4.33
+    ],
+    [
+     "Regeneron Pharmaceuticals",
+     -3.76
+    ],
+    [
+     "Roper Technologies",
+     -2.88
+    ]
+   ],
+   "fecha_cierre": "2026-12-11",
+   "frase": "Sesión positiva: 64 de 101 valores cerraron al alza y Ferrovial N.V. (+4,18%) fue el que más subió.",
+   "nivel": 26312.85,
+   "suben": [
+    [
+     "Ferrovial N.V.",
+     4.18
+    ],
+    [
+     "Honeywell Aerospace",
+     3.61
+    ],
+    [
+     "Idexx Laboratories",
+     3.25
+    ]
+   ],
+   "valores": 101,
+   "var_pct": 1.281
+  },
+  "spx": {
+   "al_alza": 242,
+   "avisos": [],
+   "bajan": [
+    [
+     "Dell Technologies",
+     -8.85
+    ],
+    [
+     "Principal Financial Group",
+     -8.63
+    ],
+    [
+     "APA Corporation",
+     -8.26
+    ]
+   ],
+   "fecha_cierre": "2026-12-11",
+   "frase": "Sesión de ligeras subidas: 242 de 503 valores cerraron al alza y United Airlines Holdings (+10,81%) fue el que más subió.",
+   "nivel": 7066.17,
+   "suben": [
+    [
+     "United Airlines Holdings",
+     10.81
+    ],
+    [
+     "Broadcom",
+     8.72
+    ],
+    [
+     "Coherent Corp.",
+     6.96
+    ]
+   ],
+   "valores": 503,
+   "var_pct": 0.278
+  },
+  "sx5e": {
+   "al_alza": 17,
+   "avisos": [],
+   "bajan": [
+    [
+     "TotalEnergies",
+     -4.56
+    ],
+    [
+     "Eni",
+     -4.38
+    ],
+    [
+     "Nokia",
+     -3.35
+    ]
+   ],
+   "fecha_cierre": "2026-12-11",
+   "frase": "Sesión negativa: 17 de 50 valores cerraron al alza y TotalEnergies (-4,56%) fue el más castigado.",
+   "nivel": 6075.43,
+   "suben": [
+    [
+     "BMW",
+     2.83
+    ],
+    [
+     "Safran",
+     2.62
+    ],
+    [
+     "ASML Holding",
+     2.51
+    ]
+   ],
+   "valores": 50,
+   "var_pct": -0.744
+  }
  }
 }
