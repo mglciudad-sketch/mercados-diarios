@@ -4422,5 +4422,134 @@
    "valores": 50,
    "var_pct": -0.005
   }
+ },
+ "2026-12-17": {
+  "ibex": {
+   "al_alza": 0,
+   "avisos": [
+    "IBEX 35: ranking calculado con 10 de 35 valores (faltan datos de algunos)."
+   ],
+   "bajan": [
+    [
+     "Merlin Properties",
+     -3.09
+    ],
+    [
+     "Acciona Energía",
+     -1.92
+    ],
+    [
+     "CaixaBank",
+     -1.71
+    ]
+   ],
+   "fecha_cierre": "2026-12-16",
+   "frase": "Sesión negativa: 0 de 10 valores cerraron al alza y Merlin Properties (-3,09%) fue el más castigado.",
+   "nivel": 18643.8,
+   "suben": [],
+   "valores": 10,
+   "var_pct": -1.242
+  },
+  "msci": {
+   "al_alza": null,
+   "avisos": [
+    "MSCI World: había un dato intradía de hoy; se ha descartado y se muestra el último cierre.",
+    "MSCI no publica gratis la composición diaria de sus más de 1.300 valores, así que este bloque no incluye los que más suben y más bajan."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-16",
+   "frase": "Sesión de ligeras subidas para la bolsa mundial en su conjunto.",
+   "nivel": 4480.1,
+   "suben": [],
+   "valores": null,
+   "var_pct": 0.493
+  },
+  "ndx": {
+   "al_alza": 74,
+   "avisos": [],
+   "bajan": [
+    [
+     "Thomson Reuters Corporation",
+     -2.78
+    ],
+    [
+     "O'Reilly Automotive",
+     -0.98
+    ],
+    [
+     "Mondelez International",
+     -0.83
+    ]
+   ],
+   "fecha_cierre": "2026-12-16",
+   "frase": "Jornada de fuertes subidas: 74 de 101 valores cerraron al alza y Strategy Inc (+4,89%) fue el que más subió.",
+   "nivel": 26252.68,
+   "suben": [
+    [
+     "Strategy Inc",
+     4.89
+    ],
+    [
+     "Coca-Cola Europacific Partners plc",
+     3.93
+    ],
+    [
+     "Astera Labs, Inc.",
+     3.79
+    ]
+   ],
+   "valores": 101,
+   "var_pct": 2.037
+  },
+  "spx": {
+   "al_alza": 302,
+   "avisos": [],
+   "bajan": [
+    [
+     "Las Vegas Sands",
+     -6.09
+    ],
+    [
+     "Chipotle Mexican Grill",
+     -4.42
+    ],
+    [
+     "Coinbase",
+     -4.13
+    ]
+   ],
+   "fecha_cierre": "2026-12-16",
+   "frase": "Sesión positiva: 302 de 503 valores cerraron al alza y Jabil (+20,99%) fue el que más subió.",
+   "nivel": 6974.08,
+   "suben": [
+    [
+     "Jabil",
+     20.99
+    ],
+    [
+     "Ciena",
+     13.68
+    ],
+    [
+     "Everpure",
+     11.88
+    ]
+   ],
+   "valores": 503,
+   "var_pct": 1.17
+  },
+  "sx5e": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del Euro Stoxx 50."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-16",
+   "frase": null,
+   "nivel": 5948.72,
+   "suben": [],
+   "valores": null,
+   "var_pct": -0.992
+  }
  }
 }
