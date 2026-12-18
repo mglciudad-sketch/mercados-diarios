@@ -4551,5 +4551,125 @@
    "valores": null,
    "var_pct": -0.992
   }
+ },
+ "2026-12-18": {
+  "ibex": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del IBEX 35."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-17",
+   "frase": null,
+   "nivel": 18838.2,
+   "suben": [],
+   "valores": null,
+   "var_pct": 1.043
+  },
+  "msci": {
+   "al_alza": null,
+   "avisos": [
+    "MSCI World: había un dato intradía de hoy; se ha descartado y se muestra el último cierre.",
+    "MSCI no publica gratis la composición diaria de sus más de 1.300 valores, así que este bloque no incluye los que más suben y más bajan."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-17",
+   "frase": "Jornada de fuertes subidas para la bolsa mundial en su conjunto.",
+   "nivel": 4601.3,
+   "suben": [],
+   "valores": null,
+   "var_pct": 2.705
+  },
+  "ndx": {
+   "al_alza": 69,
+   "avisos": [
+    "Nasdaq 100: ranking calculado con 74 de 101 valores (faltan datos de algunos)."
+   ],
+   "bajan": [
+    [
+     "Copart",
+     -0.82
+    ],
+    [
+     "Gilead Sciences",
+     -0.44
+    ],
+    [
+     "Coca-Cola Europacific Partners plc",
+     -0.37
+    ]
+   ],
+   "fecha_cierre": "2026-12-17",
+   "frase": "Jornada de fuertes subidas: 69 de 74 valores cerraron al alza y Nvidia (+11,75%) fue el que más subió.",
+   "nivel": 27406.29,
+   "suben": [
+    [
+     "Nvidia",
+     11.75
+    ],
+    [
+     "Advanced Micro Devices",
+     11.6
+    ],
+    [
+     "Monolithic Power Systems",
+     11.38
+    ]
+   ],
+   "valores": 74,
+   "var_pct": 4.394
+  },
+  "spx": {
+   "al_alza": 352,
+   "avisos": [
+    "S&P 500: ranking calculado con 432 de 503 valores (faltan datos de algunos)."
+   ],
+   "bajan": [
+    [
+     "Lennar",
+     -5.49
+    ],
+    [
+     "TKO Group Holdings",
+     -4.86
+    ],
+    [
+     "Fair Isaac",
+     -3.78
+    ]
+   ],
+   "fecha_cierre": "2026-12-17",
+   "frase": "Jornada de fuertes subidas: 352 de 432 valores cerraron al alza y Nvidia (+11,75%) fue el que más subió.",
+   "nivel": 7196.6,
+   "suben": [
+    [
+     "Nvidia",
+     11.75
+    ],
+    [
+     "Advanced Micro Devices",
+     11.6
+    ],
+    [
+     "Monolithic Power Systems",
+     11.38
+    ]
+   ],
+   "valores": 432,
+   "var_pct": 3.191
+  },
+  "sx5e": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del Euro Stoxx 50."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-17",
+   "frase": null,
+   "nivel": 6051.28,
+   "suben": [],
+   "valores": null,
+   "var_pct": 1.724
+  }
  }
 }
