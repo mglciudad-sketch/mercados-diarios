@@ -4671,5 +4671,144 @@
    "valores": null,
    "var_pct": 1.724
   }
+ },
+ "2026-12-19": {
+  "ibex": {
+   "al_alza": 31,
+   "avisos": [],
+   "bajan": [
+    [
+     "ACS",
+     -0.99
+    ],
+    [
+     "Solaria",
+     -0.18
+    ],
+    [
+     "Ferrovial",
+     -0.14
+    ]
+   ],
+   "fecha_cierre": "2026-12-18",
+   "frase": "Sesión positiva: 31 de 34 valores cerraron al alza y Grifols (+2,33%) fue el que más subió.",
+   "nivel": 19003.5,
+   "suben": [
+    [
+     "Grifols",
+     2.33
+    ],
+    [
+     "Acerinox",
+     2.14
+    ],
+    [
+     "Acciona",
+     2.09
+    ]
+   ],
+   "valores": 34,
+   "var_pct": 0.877
+  },
+  "msci": {
+   "al_alza": null,
+   "avisos": [
+    "MSCI no publica gratis la composición diaria de sus más de 1.300 valores, así que este bloque no incluye los que más suben y más bajan."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-18",
+   "frase": "Sesión positiva para la bolsa mundial en su conjunto.",
+   "nivel": 4662.0,
+   "suben": [],
+   "valores": null,
+   "var_pct": 1.319
+  },
+  "ndx": {
+   "al_alza": 84,
+   "avisos": [],
+   "bajan": [
+    [
+     "Micron Technology",
+     -6.22
+    ],
+    [
+     "Sandisk",
+     -4.38
+    ],
+    [
+     "Western Digital",
+     -3.93
+    ]
+   ],
+   "fecha_cierre": "2026-12-18",
+   "frase": "Jornada de fuertes subidas: 84 de 101 valores cerraron al alza y AppLovin (+9,25%) fue el que más subió.",
+   "nivel": 27826.76,
+   "suben": [
+    [
+     "AppLovin",
+     9.25
+    ],
+    [
+     "CoreWeave, Inc.",
+     7.56
+    ],
+    [
+     "Axon Enterprise",
+     6.32
+    ]
+   ],
+   "valores": 101,
+   "var_pct": 1.534
+  },
+  "spx": {
+   "al_alza": 405,
+   "avisos": [],
+   "bajan": [
+    [
+     "Nike, Inc.",
+     -6.65
+    ],
+    [
+     "Micron Technology",
+     -6.22
+    ],
+    [
+     "Twilio",
+     -4.67
+    ]
+   ],
+   "fecha_cierre": "2026-12-18",
+   "frase": "Sesión positiva: 405 de 503 valores cerraron al alza y AppLovin (+9,25%) fue el que más subió.",
+   "nivel": 7301.33,
+   "suben": [
+    [
+     "AppLovin",
+     9.25
+    ],
+    [
+     "Reddit",
+     7.27
+    ],
+    [
+     "Norwegian Cruise Line Holdings",
+     6.96
+    ]
+   ],
+   "valores": 503,
+   "var_pct": 1.455
+  },
+  "sx5e": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del Euro Stoxx 50."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-18",
+   "frase": null,
+   "nivel": 6120.59,
+   "suben": [],
+   "valores": null,
+   "var_pct": 1.145
+  }
  }
 }
