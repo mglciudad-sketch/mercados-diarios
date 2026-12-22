@@ -4974,5 +4974,121 @@
    "valores": 50,
    "var_pct": 1.145
   }
+ },
+ "2026-12-22": {
+  "ibex": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del IBEX 35."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-21",
+   "frase": null,
+   "nivel": 19138.5,
+   "suben": [],
+   "valores": null,
+   "var_pct": 0.71
+  },
+  "msci": {
+   "al_alza": null,
+   "avisos": [
+    "MSCI World: había un dato intradía de hoy; se ha descartado y se muestra el último cierre.",
+    "MSCI no publica gratis la composición diaria de sus más de 1.300 valores, así que este bloque no incluye los que más suben y más bajan."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-21",
+   "frase": "Sesión positiva para la bolsa mundial en su conjunto.",
+   "nivel": 4697.4,
+   "suben": [],
+   "valores": null,
+   "var_pct": 0.759
+  },
+  "ndx": {
+   "al_alza": 48,
+   "avisos": [],
+   "bajan": [
+    [
+     "Astera Labs, Inc.",
+     -6.7
+    ],
+    [
+     "Nebius Group N.V.",
+     -6.4
+    ],
+    [
+     "KLA Corporation",
+     -3.78
+    ]
+   ],
+   "fecha_cierre": "2026-12-21",
+   "frase": "Sesión de ligeras subidas: 48 de 101 valores cerraron al alza y Shopify Inc. Class A Subordinate Voting Shares (+4,79%) fue el que más subió.",
+   "nivel": 27897.92,
+   "suben": [
+    [
+     "Shopify Inc. Class A Subordinate Voting Shares",
+     4.79
+    ],
+    [
+     "Copart",
+     3.47
+    ],
+    [
+     "Intuitive Surgical",
+     2.97
+    ]
+   ],
+   "valores": 101,
+   "var_pct": 0.256
+  },
+  "spx": {
+   "al_alza": 305,
+   "avisos": [],
+   "bajan": [
+    [
+     "Hasbro",
+     -6.5
+    ],
+    [
+     "Charter Communications",
+     -4.89
+    ],
+    [
+     "Target Corporation",
+     -4.58
+    ]
+   ],
+   "fecha_cierre": "2026-12-21",
+   "frase": "Sesión positiva: 305 de 503 valores cerraron al alza y CoStar Group (+8,77%) fue el que más subió.",
+   "nivel": 7349.16,
+   "suben": [
+    [
+     "CoStar Group",
+     8.77
+    ],
+    [
+     "General Motors",
+     7.44
+    ],
+    [
+     "Vistra Corp.",
+     6.46
+    ]
+   ],
+   "valores": 503,
+   "var_pct": 0.655
+  },
+  "sx5e": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del Euro Stoxx 50."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-21",
+   "frase": null,
+   "nivel": 6160.26,
+   "suben": [],
+   "valores": null,
+   "var_pct": 0.648
+  }
  }
 }
