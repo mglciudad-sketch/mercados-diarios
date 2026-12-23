@@ -5090,5 +5090,169 @@
    "valores": null,
    "var_pct": 0.648
   }
+ },
+ "2026-12-23": {
+  "ibex": {
+   "al_alza": 24,
+   "avisos": [],
+   "bajan": [
+    [
+     "Logista",
+     -9.21
+    ],
+    [
+     "Enagás",
+     -7.0
+    ],
+    [
+     "Puig",
+     -2.37
+    ]
+   ],
+   "fecha_cierre": "2026-12-21",
+   "frase": "Sesión positiva: 24 de 35 valores cerraron al alza y ArcelorMittal (+4,94%) fue el que más subió.",
+   "nivel": 19138.5,
+   "suben": [
+    [
+     "ArcelorMittal",
+     4.94
+    ],
+    [
+     "Indra",
+     3.47
+    ],
+    [
+     "Acerinox",
+     2.9
+    ]
+   ],
+   "valores": 35,
+   "var_pct": 0.71
+  },
+  "msci": {
+   "al_alza": null,
+   "avisos": [
+    "MSCI World: había un dato intradía de hoy; se ha descartado y se muestra el último cierre.",
+    "MSCI no publica gratis la composición diaria de sus más de 1.300 valores, así que este bloque no incluye los que más suben y más bajan."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-21",
+   "frase": "Sesión positiva para la bolsa mundial en su conjunto.",
+   "nivel": 4697.4,
+   "suben": [],
+   "valores": null,
+   "var_pct": 0.759
+  },
+  "ndx": {
+   "al_alza": 48,
+   "avisos": [],
+   "bajan": [
+    [
+     "Astera Labs, Inc.",
+     -6.7
+    ],
+    [
+     "Nebius Group N.V.",
+     -6.4
+    ],
+    [
+     "KLA Corporation",
+     -3.78
+    ]
+   ],
+   "fecha_cierre": "2026-12-21",
+   "frase": "Sesión de ligeras subidas: 48 de 101 valores cerraron al alza y Shopify Inc. Class A Subordinate Voting Shares (+4,79%) fue el que más subió.",
+   "nivel": 27897.92,
+   "suben": [
+    [
+     "Shopify Inc. Class A Subordinate Voting Shares",
+     4.79
+    ],
+    [
+     "Copart",
+     3.47
+    ],
+    [
+     "Intuitive Surgical",
+     2.97
+    ]
+   ],
+   "valores": 101,
+   "var_pct": 0.256
+  },
+  "spx": {
+   "al_alza": 305,
+   "avisos": [],
+   "bajan": [
+    [
+     "Hasbro",
+     -6.5
+    ],
+    [
+     "Charter Communications",
+     -4.89
+    ],
+    [
+     "Target Corporation",
+     -4.58
+    ]
+   ],
+   "fecha_cierre": "2026-12-21",
+   "frase": "Sesión positiva: 305 de 503 valores cerraron al alza y CoStar Group (+8,77%) fue el que más subió.",
+   "nivel": 7349.16,
+   "suben": [
+    [
+     "CoStar Group",
+     8.77
+    ],
+    [
+     "General Motors",
+     7.44
+    ],
+    [
+     "Vistra Corp.",
+     6.46
+    ]
+   ],
+   "valores": 503,
+   "var_pct": 0.655
+  },
+  "sx5e": {
+   "al_alza": 40,
+   "avisos": [],
+   "bajan": [
+    [
+     "Vinci SA",
+     -3.75
+    ],
+    [
+     "ASML Holding",
+     -2.06
+    ],
+    [
+     "Adidas",
+     -0.95
+    ]
+   ],
+   "fecha_cierre": "2026-12-21",
+   "frase": "Sesión positiva: 40 de 50 valores cerraron al alza y Airbus (+3,90%) fue el que más subió.",
+   "nivel": 6160.26,
+   "suben": [
+    [
+     "Airbus",
+     3.9
+    ],
+    [
+     "Mercedes-Benz Group",
+     3.19
+    ],
+    [
+     "Adyen",
+     2.75
+    ]
+   ],
+   "valores": 50,
+   "var_pct": 0.648
+  }
  }
 }
