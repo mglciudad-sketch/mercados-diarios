@@ -5254,5 +5254,125 @@
    "valores": 50,
    "var_pct": 0.648
   }
+ },
+ "2026-12-24": {
+  "ibex": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del IBEX 35."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-23",
+   "frase": null,
+   "nivel": 19464.3,
+   "suben": [],
+   "valores": null,
+   "var_pct": 0.851
+  },
+  "msci": {
+   "al_alza": null,
+   "avisos": [
+    "MSCI World: había un dato intradía de hoy; se ha descartado y se muestra el último cierre.",
+    "MSCI no publica gratis la composición diaria de sus más de 1.300 valores, así que este bloque no incluye los que más suben y más bajan."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-23",
+   "frase": "Sesión positiva para la bolsa mundial en su conjunto.",
+   "nivel": 4721.0,
+   "suben": [],
+   "valores": null,
+   "var_pct": 0.723
+  },
+  "ndx": {
+   "al_alza": 61,
+   "avisos": [
+    "Nasdaq 100: ranking calculado con 74 de 101 valores (faltan datos de algunos)."
+   ],
+   "bajan": [
+    [
+     "Autodesk",
+     -1.96
+    ],
+    [
+     "Axon Enterprise",
+     -1.87
+    ],
+    [
+     "Roper Technologies",
+     -1.36
+    ]
+   ],
+   "fecha_cierre": "2026-12-23",
+   "frase": "Sesión positiva: 61 de 74 valores cerraron al alza y Nvidia (+4,36%) fue el que más subió.",
+   "nivel": 27865.04,
+   "suben": [
+    [
+     "Nvidia",
+     4.36
+    ],
+    [
+     "Western Digital",
+     3.16
+    ],
+    [
+     "Seagate Technology",
+     2.91
+    ]
+   ],
+   "valores": 74,
+   "var_pct": 1.223
+  },
+  "spx": {
+   "al_alza": 357,
+   "avisos": [
+    "S&P 500: ranking calculado con 430 de 503 valores (faltan datos de algunos)."
+   ],
+   "bajan": [
+    [
+     "eBay Inc.",
+     -2.8
+    ],
+    [
+     "Expedia Group",
+     -2.55
+    ],
+    [
+     "CoStar Group",
+     -2.46
+    ]
+   ],
+   "fecha_cierre": "2026-12-23",
+   "frase": "Sesión positiva: 357 de 430 valores cerraron al alza y Supermicro (+5,47%) fue el que más subió.",
+   "nivel": 7378.44,
+   "suben": [
+    [
+     "Supermicro",
+     5.47
+    ],
+    [
+     "Coherent Corp.",
+     5.27
+    ],
+    [
+     "Nvidia",
+     4.36
+    ]
+   ],
+   "valores": 430,
+   "var_pct": 0.825
+  },
+  "sx5e": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del Euro Stoxx 50."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-23",
+   "frase": null,
+   "nivel": 6241.5,
+   "suben": [],
+   "valores": null,
+   "var_pct": 1.109
+  }
  }
 }
