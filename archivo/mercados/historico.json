@@ -5489,5 +5489,170 @@
    "valores": null,
    "var_pct": 0.251
   }
+ },
+ "2026-12-26": {
+  "ibex": {
+   "al_alza": 26,
+   "avisos": [],
+   "bajan": [
+    [
+     "Logista",
+     -1.44
+    ],
+    [
+     "Amadeus IT Group",
+     -0.79
+    ],
+    [
+     "Enagás",
+     -0.72
+    ]
+   ],
+   "fecha_cierre": "2026-12-24",
+   "frase": "Sesión de ligeras subidas: 26 de 35 valores cerraron al alza y Grifols (+1,24%) fue el que más subió.",
+   "nivel": 19532.3,
+   "suben": [
+    [
+     "Grifols",
+     1.24
+    ],
+    [
+     "Santander",
+     1.0
+    ],
+    [
+     "Acerinox",
+     0.96
+    ]
+   ],
+   "valores": 35,
+   "var_pct": 0.349
+  },
+  "msci": {
+   "al_alza": null,
+   "avisos": [
+    "MSCI no publica gratis la composición diaria de sus más de 1.300 valores, así que este bloque no incluye los que más suben y más bajan."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-24",
+   "frase": "Sesión positiva para la bolsa mundial en su conjunto.",
+   "nivel": 4753.5,
+   "suben": [],
+   "valores": null,
+   "var_pct": 0.688
+  },
+  "ndx": {
+   "al_alza": 74,
+   "avisos": [],
+   "bajan": [
+    [
+     "Teradyne",
+     -2.67
+    ],
+    [
+     "Marvell Technology",
+     -2.41
+    ],
+    [
+     "Astera Labs, Inc.",
+     -2.32
+    ]
+   ],
+   "fecha_cierre": "2026-12-24",
+   "frase": "Sesión de ligeras subidas: 74 de 101 valores cerraron al alza y Strategy Inc (+7,31%) fue el que más subió.",
+   "nivel": 28003.51,
+   "suben": [
+    [
+     "Strategy Inc",
+     7.31
+    ],
+    [
+     "Axon Enterprise",
+     3.92
+    ],
+    [
+     "Workday, Inc.",
+     2.62
+    ]
+   ],
+   "valores": 101,
+   "var_pct": 0.497
+  },
+  "spx": {
+   "al_alza": 443,
+   "avisos": [],
+   "bajan": [
+    [
+     "Teradyne",
+     -2.67
+    ],
+    [
+     "Ciena",
+     -2.56
+    ],
+    [
+     "Marvell Technology",
+     -2.41
+    ]
+   ],
+   "fecha_cierre": "2026-12-24",
+   "frase": "Sesión positiva: 443 de 503 valores cerraron al alza y Generac (+6,41%) fue el que más subió.",
+   "nivel": 7430.93,
+   "suben": [
+    [
+     "Generac",
+     6.41
+    ],
+    [
+     "Tapestry, Inc.",
+     5.79
+    ],
+    [
+     "Las Vegas Sands",
+     3.98
+    ]
+   ],
+   "valores": 503,
+   "var_pct": 0.711
+  },
+  "sx5e": {
+   "al_alza": 23,
+   "avisos": [
+    "Euro Stoxx 50: ranking calculado con 27 de 50 valores (faltan datos de algunos)."
+   ],
+   "bajan": [
+    [
+     "Anheuser-Busch InBev",
+     -0.4
+    ],
+    [
+     "TotalEnergies",
+     -0.18
+    ],
+    [
+     "Airbus",
+     -0.07
+    ]
+   ],
+   "fecha_cierre": "2026-12-24",
+   "frase": "Sesión de ligeras subidas: 23 de 27 valores cerraron al alza y Hermès (+1,13%) fue el que más subió.",
+   "nivel": 6257.19,
+   "suben": [
+    [
+     "Hermès",
+     1.13
+    ],
+    [
+     "Banco Santander",
+     1.0
+    ],
+    [
+     "Ahold Delhaize",
+     0.8
+    ]
+   ],
+   "valores": 27,
+   "var_pct": 0.251
+  }
  }
 }
