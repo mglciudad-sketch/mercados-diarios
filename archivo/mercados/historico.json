@@ -6194,5 +6194,121 @@
    "valores": null,
    "var_pct": 0.229
   }
+ },
+ "2027-01-01": {
+  "ibex": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del IBEX 35."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-31",
+   "frase": null,
+   "nivel": 19522.1,
+   "suben": [],
+   "valores": null,
+   "var_pct": -0.235
+  },
+  "msci": {
+   "al_alza": null,
+   "avisos": [
+    "MSCI World: había un dato intradía de hoy; se ha descartado y se muestra el último cierre.",
+    "MSCI no publica gratis la composición diaria de sus más de 1.300 valores, así que este bloque no incluye los que más suben y más bajan."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-31",
+   "frase": "Sesión negativa para la bolsa mundial en su conjunto.",
+   "nivel": 4671.0,
+   "suben": [],
+   "valores": null,
+   "var_pct": -0.796
+  },
+  "ndx": {
+   "al_alza": 13,
+   "avisos": [],
+   "bajan": [
+    [
+     "CoreWeave, Inc.",
+     -4.18
+    ],
+    [
+     "Rocket Lab Corporation",
+     -2.82
+    ],
+    [
+     "Micron Technology",
+     -2.61
+    ]
+   ],
+   "fecha_cierre": "2026-12-31",
+   "frase": "Sesión negativa: 13 de 101 valores cerraron al alza y CoreWeave, Inc. (-4,18%) fue el más castigado.",
+   "nivel": 27264.36,
+   "suben": [
+    [
+     "Strategy Inc",
+     2.69
+    ],
+    [
+     "Autodesk",
+     1.05
+    ],
+    [
+     "MercadoLibre, Inc.",
+     0.94
+    ]
+   ],
+   "valores": 101,
+   "var_pct": -1.055
+  },
+  "spx": {
+   "al_alza": 58,
+   "avisos": [],
+   "bajan": [
+    [
+     "Norwegian Cruise Line Holdings",
+     -5.06
+    ],
+    [
+     "United Airlines Holdings",
+     -4.21
+    ],
+    [
+     "Carrier Global",
+     -4.03
+    ]
+   ],
+   "fecha_cierre": "2026-12-31",
+   "frase": "Sesión negativa: 58 de 503 valores cerraron al alza y Norwegian Cruise Line Holdings (-5,06%) fue el más castigado.",
+   "nivel": 7265.61,
+   "suben": [
+    [
+     "Freeport-McMoRan",
+     12.53
+    ],
+    [
+     "Bunge Global",
+     3.73
+    ],
+    [
+     "C.H. Robinson",
+     3.31
+    ]
+   ],
+   "valores": 503,
+   "var_pct": -0.898
+  },
+  "sx5e": {
+   "al_alza": null,
+   "avisos": [
+    "No se han podido obtener de forma fiable los valores que más suben y más bajan del Euro Stoxx 50."
+   ],
+   "bajan": [],
+   "fecha_cierre": "2026-12-31",
+   "frase": null,
+   "nivel": 6300.81,
+   "suben": [],
+   "valores": null,
+   "var_pct": -0.167
+  }
  }
 }
